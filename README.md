@@ -37,6 +37,7 @@
 #### 🎨 创意表达与内容工作流（Agent Skills）
 | 项目 | 一句话介绍 | 关键词 |
 | --- | --- | --- |
+| [**scroll-story-ppt**](https://github.com/hututu-ai/scroll-story-ppt) | 自媒体录教程神器：把逐字稿丢给 AI，几分钟生成 4 种可直接录屏讲解的高颜值网页 PPT（[在线试玩](https://hututu-ai.github.io/scroll-story-ppt/)） | `Agent Skill` `HTML PPT` `Creator` |
 | [**personal-story-pixel-mv**](https://github.com/hututu-ai/personal-story-pixel-mv) | 导演级 1080p 代码驱动像素叙事 MV 生成 Skill，内置手绘级像素美学引擎 | `Agent Skill` `Pixel Art` `MV` |
 | [**tutu-wechat-layout**](https://github.com/hututu-ai/tutu-wechat-layout) | 先选审美，再排文章：可保存个人色卡的微信公众号排版 Skill | `Agent Skill` `WeChat` `Typography` |
 | [**progress-bar-studio**](https://github.com/hututu-ai/progress-bar-studio) | 上传视频与角色，自动生成可编辑的透明动态章节进度条 | `Agent Skill` `Video` `Motion` |
