@@ -42,14 +42,11 @@
 | [**progress-bar-studio**](https://github.com/hututu-ai/progress-bar-studio) | 上传视频与角色，自动生成可编辑的透明动态章节进度条 | `Agent Skill` `Video` `Motion` |
 | [**follow-builders-daily**](https://github.com/hututu-ai/follow-builders-daily) | 把 Follow Builders 的 AI 资讯摘要变成报纸风格的 HTML 日报 | `Agent Skill` `AI News` `Editorial` |
 
-#### 📚 AI 教育与学术科研工具
+#### 📚 AI 英语教育工具
 | 项目 | 一句话介绍 | 关键词 |
 | --- | --- | --- |
 | [**english-exam-studio**](https://github.com/hututu-ai/english-exam-studio) | 英语实战讲评 Skill：逐题解析、听力分段、原文定位与课堂批注 HTML 课件 | `Agent Skill` `English` `Courseware` |
 | [**english-morning-reading**](https://github.com/hututu-ai/english-morning-reading) | 图图英语早读台：离线有声早读课件，支持自然拼读、跟读、听写与订正 | `Education` `Phonics` `Offline` |
-| [**literature-snowball**](https://github.com/hututu-ai/literature-snowball) | 文献综述双向滚雪球 Skill：查摘要、判相关、映射章节并维护 Obsidian 文献地图 | `Agent Skill` `Research` `Obsidian` |
-| [**AI-MASTER-TEACHER-ROUNDTABLE**](https://github.com/hututu-ai/AI-MASTER-TEACHER-ROUNDTABLE) | AI 名师圆桌会：多角色教育专家协作磨课与教学研讨 | `Multi-Agent` `EdTech` `Teaching` |
-| [**edulink-daily**](https://github.com/hututu-ai/edulink-daily) | 教育此间日报：已发布内容的公开归档与独立巡检 | `Education` `Daily Digest` |
 
 #### 🌿 女性健康与互动科普
 | 项目 | 一句话介绍 | 关键词 |
